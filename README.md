@@ -11,6 +11,12 @@ data from your game folder, and it stays on your computer.
 > [github.com/SayaModding/battle-of-z-pc](https://github.com/SayaModding/battle-of-z-pc), and it never ships the game's
 > data: you need your own copy. Our releases are free and have no ads, accounts or payments.
 
+> **This copy has no online play.** Battle Mode and Co-op work offline only (against the computer); there is no
+> online mode, no server connection and nothing is sent over the internet.
+>
+> **You may modify it freely.** Mods, edits to the launchers, setup and tools, and your own changed versions of
+> this release are all allowed and welcome, including sharing them. See [Modifying](#modifying).
+
 ## What works
 
 - The whole game loop: boot, opening movie, menus, saving, story missions and battles, Battle Mode against the
@@ -33,7 +39,8 @@ data from your game folder, and it stays on your computer.
 - `Report a Problem.bat`: checks the PC, starts the game once and writes `problem_report.txt` (nothing is sent
   anywhere) to attach to an issue.
 
-Not in this release: online play.
+Not in this copy: online play. The game's online menus have nothing to connect to, and the program makes no
+internet connections.
 
 ## Requirements
 
@@ -73,11 +80,23 @@ S = Triangle, Q = L1, W = R1, 1 = L2, 2 = R2.
 
 This project was made with the help of AI.
 
+## Modifying
+
+This release is fully allowed to be modified. You may:
+
+- make and share mods for it (the `mods` folder, see `mods\README.txt`);
+- change the launchers (`.bat`), the setup, the problem report and the mod combiner in `tools\mod_merge`;
+- share your own changed versions of the release, with or without credit.
+
+Nothing needs to be asked first. Your changes are yours. You still need your own copy of the game, and so does
+everyone you share with: do not include the game's data.
+
 ## Licence
 
-The mod combiner runs on a private copy of Python, under the Python Software Foundation License
-(`tools\python\LICENSE.txt`). The game's code inside the program comes from the game and is not ours to
-license: it belongs to the game's rights holders.
+Everything this project made (the launchers, setup, tools and the PC side of the program) may be used,
+modified and shared by anyone, for any purpose, without asking. The mod combiner runs on a private copy of
+Python, under the Python Software Foundation License (`tools\python\LICENSE.txt`). The game's code inside the
+program comes from the game and is not ours to license: it belongs to the game's rights holders.
 
 ## Legal
 
