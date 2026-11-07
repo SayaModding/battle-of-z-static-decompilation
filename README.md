@@ -1,0 +1,87 @@
+# Battle of Z PC
+
+A native PC port of **Dragon Ball Z: Battle of Z** (PlayStation 3, USA release, BLUS31314), built by static
+recompilation. It is the game's own code translated to x86-64 and compiled for Windows, with a new renderer
+(Direct3D 12), sound and input layer underneath; it is not an emulator.
+
+This repository contains **no game data**. You need your own copy of that release: the setup reads the game's
+data from your game folder, and it stays on your computer.
+
+> **Official source.** This project lives only at
+> [github.com/SayaModding/battle-of-z-pc](https://github.com/SayaModding/battle-of-z-pc), and it never ships the game's
+> data: you need your own copy. Our releases are free and have no ads, accounts or payments.
+
+## What works
+
+- The whole game loop: boot, opening movie, menus, saving, story missions and battles, Battle Mode against the
+  computer.
+- A Direct3D 12 renderer for the game's RSX graphics, with the game's own shaders translated to HLSL. New
+  shaders are prepared in the background and kept on disk (`game\shadercache`), so the first battles stutter
+  a little and later ones don't. While a character's shaders are being prepared it is left out for a moment
+  rather than drawn as a black shape.
+- The game's frame lock: battles run at the console's 30 frames a second and the speed of the original.
+- Music, voices, sound effects and the opening movie.
+- Keyboard and Xbox controllers.
+- DLC: point the setup at your `keys_0x.edat` files (or your RPCS3 folder) and the DLC characters are there.
+- Mods: folders or `.zip` files in the `mods` folder, started with `Play BoZ with Mods.bat`. They are applied
+  while the game reads its files, so your game folder is never changed. Several mods are combined into one when
+  the game starts: mods that change the same game archive work together, and two mods changing the same table
+  (`.gop`) are merged row by row. Modded play keeps its own save (`game\gamedata_mods`), started from a copy of
+  your normal save, so a mod cannot break your normal save. See `mods\README.txt` in the release.
+- An optional 100% save (everything unlocked) in `Optional - 100% Save`; installing it moves any save you
+  already have to a backup folder first.
+- `Report a Problem.bat`: checks the PC, starts the game once and writes `problem_report.txt` (nothing is sent
+  anywhere) to attach to an issue.
+
+Not in this release: online play.
+
+## Requirements
+
+- Windows 10 / 11, 64-bit.
+- A graphics card with Direct3D 12 support.
+- A processor with AVX2 (Intel Haswell / AMD Excavator, 2013, or newer). Most of the work is on the processor;
+  a recent mid-range CPU is recommended.
+- Your own copy of the game: the unmodified **USA disc release (BLUS31314)** as a folder with `PS3_GAME` inside
+  it (a disc dump). DLC is optional.
+
+## Installing a release
+
+Unpack `battle-of-z-pc-windows-x64.zip` from the [Releases](https://github.com/SayaModding/battle-of-z-pc/releases)
+page into a folder you can write to (not Program Files), and start **`Play BoZ.bat`**. The first time, the setup
+window asks for your game folder and, optionally, your DLC; it checks that the game is the unmodified USA
+release, links to your game folder (nothing is copied) and starts the game. After that `Play BoZ.bat` goes
+straight in. `Change Game Folder.bat` opens the setup again, for another game folder or after moving the
+folder.
+
+Windows may warn that the program comes from an unknown publisher (the files are not signed): More info, Run
+anyway. If your antivirus removed `game\BoZRecomp.exe`, restore it and allow it.
+
+Controls on the keyboard: Enter = START, Tab = SELECT, arrows = d-pad, Z = Cross, X = Circle, A = Square,
+S = Triangle, Q = L1, W = R1, 1 = L2, 2 = R2.
+
+## Layout of a release
+
+| Path | Contents |
+|---|---|
+| `Play BoZ.bat` | The game, without mods, with your normal save |
+| `Play BoZ with Mods.bat` | The game with the mods in `mods`, with its own save |
+| `game\` | The program; your saves (`gamedata`, `gamedata_mods`) and the shader cache are written here |
+| `setup\` | The setup window and the problem report |
+| `mods\`, `mods_disabled\` | Mods in use, and mods kept but not loaded |
+| `tools\` | The mod combiner and the small private Python it runs on |
+| `Optional - 100% Save\` | The everything-unlocked save and its installer |
+
+This project was made with the help of AI.
+
+## Licence
+
+The mod combiner runs on a private copy of Python, under the Python Software Foundation License
+(`tools\python\LICENSE.txt`). The game's code inside the program comes from the game and is not ours to
+license: it belongs to the game's rights holders.
+
+## Legal
+
+This project is not affiliated with or endorsed by Bandai Namco Entertainment, Shueisha, Toei Animation or the
+game's developers. It exists for preservation, study and interoperability, and distributes none of the game's
+assets. All rights to the game belong to their owners. You need your own legally obtained copy of the game to
+use it.
