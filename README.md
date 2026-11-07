@@ -26,6 +26,10 @@ data from your game folder, and it stays on your computer.
   a little and later ones don't. While a character's shaders are being prepared it is left out for a moment
   rather than drawn as a black shape.
 - The game's frame lock: battles run at the console's 30 frames a second and the speed of the original.
+- A display settings menu on **F9** (from 0.1.2): Windowed, Borderless or Full screen, the resolution, and
+  the frame rate (30, the original, up to 240: the game keeps its own speed and in-between frames are added;
+  a few effects still move at 30). Works with the keyboard or a controller; Alt+Enter switches between
+  Windowed and Borderless. The picture keeps its 16:9 shape. Saved in `game\display.ini`.
 - Music, voices, sound effects and the opening movie.
 - Keyboard and controllers: Xbox controllers, and PS5 (DualSense), PS4 (DualShock 4) and Switch Pro controllers
   natively by USB or Bluetooth (from 0.1.1), with rumble. PlayStation buttons map one to one (Cross is Cross).
@@ -66,7 +70,7 @@ Windows may warn that the program comes from an unknown publisher (the files are
 anyway. If your antivirus removed `game\BoZRecomp.exe`, restore it and allow it.
 
 Controls on the keyboard: Enter = START, Tab = SELECT, arrows = d-pad, Z = Cross, X = Circle, A = Square,
-S = Triangle, Q = L1, W = R1, 1 = L2, 2 = R2.
+S = Triangle, Q = L1, W = R1, 1 = L2, 2 = R2. F9 = display settings.
 
 ## Layout of a release
 
