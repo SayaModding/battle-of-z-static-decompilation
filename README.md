@@ -27,7 +27,9 @@ data from your game folder, and it stays on your computer.
   rather than drawn as a black shape.
 - The game's frame lock: battles run at the console's 30 frames a second and the speed of the original.
 - Music, voices, sound effects and the opening movie.
-- Keyboard and Xbox controllers.
+- Keyboard and controllers: Xbox controllers, and PS5 (DualSense), PS4 (DualShock 4) and Switch Pro controllers
+  natively by USB or Bluetooth (from 0.1.1), with rumble. PlayStation buttons map one to one (Cross is Cross).
+  Controllers can be connected while the game runs; the first one is player 1.
 - DLC: point the setup at your `keys_0x.edat` files (or your RPCS3 folder) and the DLC characters are there.
 - Mods: folders or `.zip` files in the `mods` folder, started with `Play BoZ with Mods.bat`. They are applied
   while the game reads its files, so your game folder is never changed. Several mods are combined into one when
@@ -72,7 +74,7 @@ S = Triangle, Q = L1, W = R1, 1 = L2, 2 = R2.
 |---|---|
 | `Play BoZ.bat` | The game, without mods, with your normal save |
 | `Play BoZ with Mods.bat` | The game with the mods in `mods`, with its own save |
-| `game\` | The program; your saves (`gamedata`, `gamedata_mods`) and the shader cache are written here |
+| `game\` | The program and `SDL2.dll` (controllers); your saves (`gamedata`, `gamedata_mods`) and the shader cache are written here |
 | `setup\` | The setup window and the problem report |
 | `mods\`, `mods_disabled\` | Mods in use, and mods kept but not loaded |
 | `tools\` | The mod combiner and the small private Python it runs on |
@@ -95,7 +97,9 @@ everyone you share with: do not include the game's data.
 
 Everything this project made (the launchers, setup, tools and the PC side of the program) may be used,
 modified and shared by anyone, for any purpose, without asking. The mod combiner runs on a private copy of
-Python, under the Python Software Foundation License (`tools\python\LICENSE.txt`). The game's code inside the
+Python, under the Python Software Foundation License (`tools\python\LICENSE.txt`). PlayStation and Switch
+controllers are read through [SDL2](https://www.libsdl.org) (`game\SDL2.dll`, zlib licence,
+`game\SDL2-LICENSE.txt`). The game's code inside the
 program comes from the game and is not ours to license: it belongs to the game's rights holders.
 
 ## Legal
