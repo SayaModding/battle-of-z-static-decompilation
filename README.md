@@ -29,7 +29,10 @@ data from your game folder, and it stays on your computer.
 - A display settings menu on **F9** (from 0.1.2): Windowed, Borderless or Full screen, the resolution, and
   the frame rate (30, the original, up to 240: the game keeps its own speed and in-between frames are added;
   a few effects still move at 30). Works with the keyboard or a controller; Alt+Enter switches between
-  Windowed and Borderless. The picture keeps its 16:9 shape. Saved in `game\display.ini`.
+  Windowed and Borderless. Saved in `game\display.ini`.
+- Aspect ratio options in the same menu (from 0.1.3): 16:9 (the original, with black bars on other screen
+  shapes), Stretch to fill, Zoom to fill (fills the screen without stretching and cuts the edges), or 4:3,
+  16:10, 21:9 and 32:9 (the picture stretched to that shape). The game itself still draws a 16:9 picture.
 - Music, voices, sound effects and the opening movie.
 - Keyboard and controllers: Xbox controllers, and PS5 (DualSense), PS4 (DualShock 4) and Switch Pro controllers
   natively by USB or Bluetooth (from 0.1.1), with rumble. PlayStation buttons map one to one (Cross is Cross).
