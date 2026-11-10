@@ -22,7 +22,8 @@ data from your game folder, and it stays on your computer.
 - The whole game loop: boot, opening movie, menus, saving, story missions and battles, Battle Mode against the
   computer.
 - A Direct3D 12 renderer for the game's RSX graphics, with the game's own shaders translated to HLSL. New
-  shaders are prepared in the background and kept on disk (`game\shadercache`), so the first battles stutter
+  shaders are prepared in the background (several threads) and kept on disk with the graphics card's
+  ready-made pipelines (`game\shadercache`, `pipelines.bin`), so the first battles stutter
   a little and later ones don't. While a character's shaders are being prepared it is left out for a moment
   rather than drawn as a black shape.
 - The game's frame lock: battles run at the console's 30 frames a second and the speed of the original.
@@ -33,6 +34,16 @@ data from your game folder, and it stays on your computer.
 - Aspect ratio options in the same menu (from 0.1.3): 16:9 (the original, with black bars on other screen
   shapes), Stretch to fill, Zoom to fill (fills the screen without stretching and cuts the edges), or 4:3,
   16:10, 21:9 and 32:9 (the picture stretched to that shape). The game itself still draws a 16:9 picture.
+- Picture quality options in the same menu (from 0.1.4): **Render resolution** 1x (720p, the original),
+  1.5x, 2x, 3x or 4x (the game really draws at 1080p, 1440p, 4K...; changes right away on Apply; needs a
+  stronger graphics card, and falls back to 1x if the card runs out of memory), **FXAA** anti-aliasing,
+  **anisotropic texture filtering** up to 16x, and **sharpening** (Catmull-Rom scaling with
+  contrast-limited sharpening). Lines stay 1 pixel wide at higher render resolutions.
+- The menu has tabs (Display, Picture quality, Save data), works with the **mouse**, and opens on a
+  controller with **Start + Select** together (from 0.1.4). The Save data tab installs the 100% save
+  (your current save is backed up first) and restarts the game. When the PC can't keep up with a high
+  frame rate, the frame rate steps down evenly (120, 90, 60) so the game keeps its normal speed; effects made
+  of many identical pieces (auras, particles) no longer flicker in the in-between frames.
 - Music, voices, sound effects and the opening movie.
 - Keyboard and controllers: Xbox controllers, and PS5 (DualSense), PS4 (DualShock 4) and Switch Pro controllers
   natively by USB or Bluetooth (from 0.1.1), with rumble. PlayStation buttons map one to one (Cross is Cross).
