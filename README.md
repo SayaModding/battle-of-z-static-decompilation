@@ -68,15 +68,16 @@ internet connections.
 - A graphics card with Direct3D 12 support.
 - A processor with AVX2 (Intel Haswell / AMD Excavator, 2013, or newer). Most of the work is on the processor;
   a recent mid-range CPU is recommended.
-- Your own copy of the game: the unmodified **USA disc release (BLUS31314)** as a folder with `PS3_GAME` inside
-  it (a disc dump). DLC is optional.
+- Your own copy of the game: the unmodified **USA disc release (BLUS31314)**, either as a folder with `PS3_GAME`
+  inside it (a disc dump) or, from 0.1.6, as a decrypted disc image (`.iso`). DLC is optional.
 
 ## Installing a release
 
 Unpack `battle-of-z-pc-windows-x64.zip` from the [Releases](https://github.com/SayaModding/battle-of-z-pc/releases)
 page into a folder you can write to (not Program Files), and start **`Play BoZ.bat`**. The first time, the setup
-window asks for your game folder and, optionally, your DLC; it checks that the game is the unmodified USA
-release, links to your game folder (nothing is copied) and starts the game. After that `Play BoZ.bat` goes
+window asks for your game folder or disc image and, optionally, your DLC; it checks that the game is the
+unmodified USA release, links to your game folder (nothing is copied; a disc image is copied out into the
+install folder instead, so it needs about the game's size in free space) and starts the game. After that `Play BoZ.bat` goes
 straight in. `Change Game Folder.bat` opens the setup again, for another game folder or after moving the
 folder.
 
