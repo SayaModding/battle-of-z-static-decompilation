@@ -41,8 +41,9 @@ data from your game folder, and it stays on your computer.
   contrast-limited sharpening). Lines stay 1 pixel wide at higher render resolutions.
 - The menu has tabs (Display, Picture quality, Save data), works with the **mouse**, and opens on a
   controller with **Start + Select** together (from 0.1.4). The Save data tab installs the 100% save
-  (your current save is backed up first) and restarts the game. When the PC can't keep up with a high
-  frame rate, the frame rate steps down evenly (120, 90, 60) so the game keeps its normal speed; effects made
+  (your current save is backed up first) and restarts the game. **Frame rate mode** (from 0.1.8): Fixed
+  (the default) always keeps the chosen frame rate; Adaptive steps down evenly (120, 90, 60) when the PC can't
+  keep up, so the game keeps its normal speed. Effects made
   of many identical pieces (auras, particles) no longer flicker in the in-between frames.
 - Music, voices, sound effects and the opening movie.
 - Keyboard and controllers: Xbox controllers, and PS5 (DualSense), PS4 (DualShock 4) and Switch Pro controllers
@@ -58,6 +59,12 @@ data from your game folder, and it stays on your computer.
   already have to a backup folder first.
 - `Report a Problem.bat`: checks the PC, starts the game once and writes `problem_report.txt` (nothing is sent
   anywhere) to attach to an issue.
+- A **Free camera** tab in the F9 menu (from 0.1.8): fly the camera during a battle, freeze the fight, hide the HUD.
+- A **Mods** tab in the F9 menu (from 0.1.8) with two switches:
+  - **Skip intro** (on by default): no logos or opening movie, the game starts at "PRESS START".
+  - **Japanese soundtrack** (off by default): the Japanese release's music. US copies only have an empty
+    placeholder for it, so it needs your own Japanese copy (BLJS10234): run `Add Japanese Music.bat` once and
+    pick its folder, then turn the switch on.
 
 Not in this copy: online play. The game's online menus have nothing to connect to, and the program makes no
 internet connections.
@@ -93,6 +100,7 @@ S = Triangle, Q = L1, W = R1, 1 = L2, 2 = R2. F9 = display settings.
 |---|---|
 | `Play BoZ.bat` | The game, without mods, with your normal save |
 | `Play BoZ with Mods.bat` | The game with the mods in `mods`, with its own save |
+| `Add Japanese Music.bat` | Copies the Japanese music from your own Japanese copy (for the Japanese soundtrack switch) |
 | `game\` | The program and `SDL2.dll` (controllers); your saves (`gamedata`, `gamedata_mods`) and the shader cache are written here |
 | `setup\` | The setup window and the problem report |
 | `mods\`, `mods_disabled\` | Mods in use, and mods kept but not loaded |
