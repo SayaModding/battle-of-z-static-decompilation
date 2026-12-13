@@ -6,7 +6,7 @@
 
 Choose Apply to use the changes. Keyboard: arrows, Enter, Esc. Controller: d-pad or stick, Cross, Circle. The game gets no input while the menu is open. Alt+Enter switches between Windowed and Borderless. Settings are saved in `game\display.ini`.
 
-Download **battle-of-z-pc-windows-x64.zip** and unpack it over your existing folder (your saves, settings and mods are kept), or into a new folder. You need your own copy of the game (USA disc release, BLUS31314). See the [README](https://github.com/SayaModding/battle-of-z-pc#readme).
+Download **battle-of-z-static-decompilation-windows-x64.zip** and unpack it over your existing folder (your saves, settings and mods are kept), or into a new folder. You need your own copy of the game (USA disc release, BLUS31314). See the [README](https://github.com/SayaModding/battle-of-z-static-decompilation#readme).
 
-**This copy has no online play** (offline only, no internet connection). **It is fully allowed to be modified**: mods, edited launchers/tools and your own changed versions may be shared, as long as you credit **SayaModding** and link to [this page](https://github.com/SayaModding/battle-of-z-pc).
+**This copy has no online play** (offline only, no internet connection). **It is fully allowed to be modified**: mods, edited launchers/tools and your own changed versions may be shared, as long as you credit **SayaModding** and link to [this page](https://github.com/SayaModding/battle-of-z-static-decompilation).
 

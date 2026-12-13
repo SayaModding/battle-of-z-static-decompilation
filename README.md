@@ -1,4 +1,4 @@
-# Dragon Ball Z: Battle of Z - Static Decompilation
+# Battle of Z Static Decompilation
 
 A static decompilation of **Dragon Ball Z: Battle of Z** (PlayStation 3, USA release, BLUS31314) that runs natively
 on Windows. It is the game's own code translated to x86-64 and compiled for Windows, with a new renderer
@@ -8,7 +8,7 @@ This repository contains **no game data**. You need your own copy of that releas
 data from your game folder, and it stays on your computer.
 
 > **Official source.** This project lives only at
-> [github.com/SayaModding/battle-of-z-pc](https://github.com/SayaModding/battle-of-z-pc), and it never ships the game's
+> [github.com/SayaModding/battle-of-z-static-decompilation](https://github.com/SayaModding/battle-of-z-static-decompilation), and it never ships the game's
 > data: you need your own copy. Our releases are free and have no ads, accounts or payments.
 
 > **This copy has no online play.** Battle Mode and Co-op work offline only (against the computer); there is no
@@ -81,7 +81,7 @@ internet connections.
 
 ## Installing a release
 
-Unpack `battle-of-z-pc-windows-x64.zip` from the [Releases](https://github.com/SayaModding/battle-of-z-pc/releases)
+Unpack `battle-of-z-static-decompilation-windows-x64.zip` from the [Releases](https://github.com/SayaModding/battle-of-z-static-decompilation/releases)
 page into a folder you can write to (not Program Files), and start **`Play BoZ.bat`**. The first time, the setup
 window asks for your game folder or disc image and, optionally, your DLC; it checks that the game is the
 unmodified USA release, links to your game folder (nothing is copied; a disc image is copied out into the
@@ -119,7 +119,7 @@ This release is fully allowed to be modified. You may:
 - share your own changed versions of the release.
 
 **Credit is required.** If you use this static decompilation, or any part of it, in something you share, credit
-**SayaModding** and link to [this page](https://github.com/SayaModding/battle-of-z-pc).
+**SayaModding** and link to [this page](https://github.com/SayaModding/battle-of-z-static-decompilation).
 
 You don't need to ask first. Your changes are yours. You still need your own copy of the game, and so does
 everyone you share with: do not include the game's data.
