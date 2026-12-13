@@ -1,7 +1,7 @@
-# Battle of Z PC
+# Dragon Ball Z: Battle of Z - Static Decompilation
 
-A native PC port of **Dragon Ball Z: Battle of Z** (PlayStation 3, USA release, BLUS31314), built by static
-recompilation. It is the game's own code translated to x86-64 and compiled for Windows, with a new renderer
+A static decompilation of **Dragon Ball Z: Battle of Z** (PlayStation 3, USA release, BLUS31314) that runs natively
+on Windows. It is the game's own code translated to x86-64 and compiled for Windows, with a new renderer
 (Direct3D 12), sound and input layer underneath; it is not an emulator.
 
 This repository contains **no game data**. You need your own copy of that release: the setup reads the game's
@@ -15,7 +15,8 @@ data from your game folder, and it stays on your computer.
 > online mode, no server connection and nothing is sent over the internet.
 >
 > **You may modify it freely.** Mods, edits to the launchers, setup and tools, and your own changed versions of
-> this release are all allowed and welcome, including sharing them. See [Modifying](#modifying).
+> this release are all allowed and welcome, including sharing them, **as long as you credit SayaModding**.
+> See [Modifying](#modifying).
 
 ## What works
 
@@ -115,15 +116,19 @@ This release is fully allowed to be modified. You may:
 
 - make and share mods for it (the `mods` folder, see `mods\README.txt`);
 - change the launchers (`.bat`), the setup, the problem report and the mod combiner in `tools\mod_merge`;
-- share your own changed versions of the release, with or without credit.
+- share your own changed versions of the release.
 
-Nothing needs to be asked first. Your changes are yours. You still need your own copy of the game, and so does
+**Credit is required.** If you use this static decompilation, or any part of it, in something you share, credit
+**SayaModding** and link to [this page](https://github.com/SayaModding/battle-of-z-pc).
+
+You don't need to ask first. Your changes are yours. You still need your own copy of the game, and so does
 everyone you share with: do not include the game's data.
 
 ## Licence
 
-Everything this project made (the launchers, setup, tools and the PC side of the program) may be used,
-modified and shared by anyone, for any purpose, without asking. The mod combiner runs on a private copy of
+Everything this project made (the launchers, setup, tools and the new Windows side of the program) may be used,
+modified and shared by anyone, for any purpose, without asking, as long as SayaModding is credited (see
+[Modifying](#modifying)). The mod combiner runs on a private copy of
 Python, under the Python Software Foundation License (`tools\python\LICENSE.txt`). PlayStation and Switch
 controllers are read through [SDL2](https://www.libsdl.org) (`game\SDL2.dll`, zlib licence,
 `game\SDL2-LICENSE.txt`). The game's code inside the

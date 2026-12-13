@@ -9,4 +9,5 @@ The game itself still draws a 16:9 picture: these options change how it is place
 
 Download **battle-of-z-pc-windows-x64.zip** and unpack it over your existing folder (your saves, settings and mods are kept), or into a new folder. You need your own copy of the game (USA disc release, BLUS31314). See the [README](https://github.com/SayaModding/battle-of-z-pc#readme).
 
-**This copy has no online play** (offline only, no internet connection). **It is fully allowed to be modified**: mods, edited launchers/tools and your own changed versions may be shared freely.
+**This copy has no online play** (offline only, no internet connection). **It is fully allowed to be modified**: mods, edited launchers/tools and your own changed versions may be shared, as long as you credit **SayaModding** and link to [this page](https://github.com/SayaModding/battle-of-z-pc).
+
