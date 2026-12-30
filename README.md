@@ -110,6 +110,12 @@ S = Triangle, Q = L1, W = R1, 1 = L2, 2 = R2. F9 = display settings.
 
 This project was made with the help of AI.
 
+## Source code
+
+[`source`](source) builds the whole original game, without mods. The game's own code is not stored there: a tool
+generates it on your PC from your own legally obtained copy, and refuses anything else. See
+[`source/README.md`](source/README.md).
+
 ## Modifying
 
 This release is fully allowed to be modified. You may:

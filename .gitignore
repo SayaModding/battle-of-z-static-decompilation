@@ -1,2 +1,15 @@
 # Release archives are uploaded to GitHub Releases, not committed.
 *.zip
+
+# Never commit anything made from the game
+recompiled*/
+generated_tables/
+spu/jobs/
+*.elf
+*.BIN
+app_keys.txt
+
+**/bin/
+**/obj/
+**/build/
+__pycache__/
